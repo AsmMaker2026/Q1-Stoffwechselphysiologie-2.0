@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stoffwechselphysiologie | Bio Q1</title>
+
+<style>
+:root {
+  --dark: #173b36;
+  --green: #28685b;
+  --mint: #e6f1ec;
+  --gold: #d6a64c;
+  --paper: #f5f6f1;
+  --text: #263b36;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--paper);
+  color: var(--text);
+}
+
+header {
+  background: var(--dark);
+  color: white;
+  padding: 38px 20px;
+  text-align: center;
+}
+
+header .tag {
+  color: #c9dfd4;
+  letter-spacing: 2px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+header h1 {
+  font-size: clamp(25px, 5vw, 38px);
+  margin: 14px 0 8px;
+}
+
+header p { color: #d5e5dd; }
+
+main {
+  max-width: 850px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.overview {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.pill {
+  background: var(--mint);
+  padding: 10px 16px;
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+.progress {
+  height: 7px;
+  background: #dce5df;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 12px 0 28px;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: var(--green);
+  transition: width .3s;
+}
+
+.card {
+  background: white;
+  min-height: 270px;
+  border-radius: 18px;
+  padding: 35px 25px;
+  box-shadow: 0 8px 30px #173b3612;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid #e4e9e3;
+  transition: .2s;
+}
+
+.card:hover { transform: translateY(-2px); }
+
+.card-label {
+  color: var(--green);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+#cardText {
+  font-size: clamp(21px, 4vw, 29px);
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.card-hint {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #75867e;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 24px 0;
+}
+
+button {
+  border: none;
+  padding: 13px 22px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.primary {
+  background: var(--green);
+  color: white;
+}
+
+.secondary {
+  background: var(--mint);
+  color: var(--dark);
+}
+
+button:hover { opacity: .85; }
+
+.extra {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 25px;
+}
+
+.extra button {
+  background: transparent;
+  color: var(--green);
+  padding: 5px;
+}
+
+#hintText {
+  display: none;
+  margin-top: 12px;
+  color: #52665d;
+  line-height: 1.5;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #78877f;
+  font-size: 13px;
+}
+
+select {
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #d5dfd8;
+  background: white;
+}
+
+@media(max-width: 500px) {
+  main { margin-top: 22px; }
+  .card { min-height: 300px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="tag">Biologie · Qualifikationsphase · Grundkurs</div>
+  <h1>Stoffwechselphysiologie</h1>
+  <p>Wissen aktivieren. Zusammenhänge verstehen. Sicher ins Abitur.</p>
+</header>
+
+<main>
+
+  <div class="overview">
+    <span class="pill" id="topic">Q1 Wiederholung</span>
+    <span class="pill" id="counter">Karte 1 von 30</span>
+  </div>
+
+  <div class="progress">
+    <div id="progressBar"></div>
+  </div>
+
+  <div class="card" onclick="flipCard()">
+    <div class="card-label" id="cardLabel">Begriff</div>
+    <div id="cardText">Karten werden geladen ...</div>
+    <div class="card-hint" id="clickHint">
+      Antippen oder klicken zum Aufdecken
+    </div>
+  </div>
+
+  <div class="buttons">
+    <button class="secondary" onclick="previousCard()">← Zurück</button>
+    <button class="primary" onclick="flipCard()">Antwort zeigen</button>
+    <button class="secondary" onclick="nextCard()">Weiter →</button>
+  </div>
+
+  <div class="extra">
+    <strong>💡 Lernhilfe</strong>
+    <div>
+      <button onclick="showHint()">Hinweis anzeigen</button>
+    </div>
+    <div id="hintText"></div>
+  </div>
+
+  <div class="buttons">
+    <button class="secondary" onclick="shuffleCards()">🔀 Karten mischen</button>
+    <button class="secondary" onclick="resetCards()">↺ Neu beginnen</button>
+  </div>
+
+</main>
+
+<footer>
+  Biologie Q1 · Stoffwechselphysiologie · Lernplattform
+</footer>
+
+<script>
+let cards = [];
+let current = 0;
+let showingAnswer = false;
+let originalCards = [];
+
+async function loadCards() {
+  try {
+    const response = await fetch(
+      "stoffwechselphysiologie_q1_bio_gk_nrw.json"
+    );
+
+    if (!response.ok) throw new Error("Datei nicht gefunden");
+
+    const data = await response.json();
+
+    cards = data.flashcards;
+    originalCards = [...cards];
+
+    document.querySelector("header h1").textContent = data.title;
+    document.querySelector("header p").textContent = data.subject;
+
+    renderCard();
+  } catch (error) {
+    document.getElementById("cardText").textContent =
+      "Die Lernkarten konnten nicht geladen werden. Bitte überprüfe die JSON-Datei.";
+  }
+}
+
+function renderCard() {
+  if (!cards.length) return;
+
+  const card = cards[current];
+
+  showingAnswer = false;
+
+  document.getElementById("cardLabel").textContent = "Begriff";
+  document.getElementById("cardText").textContent = card.front;
+  document.getElementById("clickHint").textContent =
+    "Antippen oder klicken zum Aufdecken";
+
+  document.getElementById("counter").textContent =
+    `Karte ${current + 1} von ${cards.length}`;
+
+  document.getElementById("progressBar").style.width =
+    ((current + 1) / cards.length * 100) + "%";
+
+  document.getElementById("hintText").style.display = "none";
+  document.getElementById("hintText").textContent = card.hint || "";
+}
+
+function flipCard() {
+  if (!cards.length) return;
+
+  showingAnswer = !showingAnswer;
+
+  const card = cards[current];
+
+  document.getElementById("cardLabel").textContent =
+    showingAnswer ? "Erklärung" : "Begriff";
+
+  document.getElementById("cardText").textContent =
+    showingAnswer ? card.back : card.front;
+
+  document.getElementById("clickHint").textContent =
+    showingAnswer ? "Klicken für die Frage" : "Klicken für die Antwort";
+}
+
+function nextCard() {
+  if (!cards.length) return;
+  current = (current + 1) % cards.length;
+  renderCard();
+}
+
+function previousCard() {
+  if (!cards.length) return;
+  current = (current - 1 + cards.length) % cards.length;
+  renderCard();
+}
+
+function showHint() {
+  const hint = document.getElementById("hintText");
+  hint.style.display = hint.style.display === "block" ? "none" : "block";
+}
+
+function shuffleCards() {
+  cards = [...cards].sort(() => Math.random() - 0.5);
+  current = 0;
+  renderCard();
+}
+
+function resetCards() {
+  cards = [...originalCards];
+  current = 0;
+  renderCard();
+}
+
+document.addEventListener("keydown", event => {
+  if (event.key === "ArrowRight") nextCard();
+  if (event.key === "ArrowLeft") previousCard();
+  if (event.key === " " && event.target.tagName !== "BUTTON") {
+    event.preventDefault();
+    flipCard();
+  }
+});
+
+loadCards();
+</script>
+
+</body>
+</html>
