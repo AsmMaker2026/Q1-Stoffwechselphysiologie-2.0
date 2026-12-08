@@ -1,0 +1,157 @@
+{
+  "title": "Stoffwechselphysiologie Q1 Bio GK NRW",
+  "subject": "Biologie Q1 Grundkurs (Kernlehrplan NRW)",
+  "card_count": 30,
+  "flashcards": [
+    {
+      "front": "Katabolismus",
+      "back": "Abbauender Stoffwechsel, bei dem komplexe organische Moleküle unter Freisetzung von Energie (z. B. als ATP und Reduktionsäquivalente) in einfachere Bausteine zerlegt werden.",
+      "hint": "Denk an Abbau und Energiefreisetzung, etwa bei der Zellatmung."
+    },
+    {
+      "front": "Anabolismus",
+      "back": "Aufbauender Stoffwechsel, bei dem unter Energieverbrauch (z. B. ATP und NADPH/H+) körpereigene oder energiereiche Stoffe aus einfacheren Vorstufen synthetisiert werden.",
+      "hint": "Denk an Aufbau und Energiebedarf, etwa bei der Fotosynthese."
+    },
+    {
+      "front": "Offenes System in der Biologie",
+      "back": "Ein System (z. B. Zelle oder Organismus), das ständig sowohl Stoffe als auch Energie mit seiner Umgebung austauscht, um im Fließgleichgewicht zu bleiben.",
+      "hint": "Aufnahme von Nährstoffen/Licht und Abgabe von Wärme/Abfallstoffen."
+    },
+    {
+      "front": "Aktivierungsenergie",
+      "back": "Die Energiemenge, die nötig ist, um Edukte in den energetisch ungünstigen Übergangszustand einer chemischen Reaktion zu überführen; Enzyme senken diese.",
+      "hint": "Stell dir eine Energieschwelle vor, die überwunden werden muss."
+    },
+    {
+      "front": "Aktives Zentrum eines Enzyms",
+      "back": "Spezifisch geformter Bereich eines Enzyms, an den das Substrat bindet und wo die katalytische Umsetzung zum Produkt stattfindet.",
+      "hint": "Schlüssel-Schloss-Prinzip bzw. Induced-Fit-Modell."
+    },
+    {
+      "front": "Denaturierung eines Enzyms",
+      "back": "Verlust der nativen räumlichen Struktur (Tertiär-/Quartärstruktur), meist irreversibel durch Hitze oder extreme pH-Werte, wodurch das aktive Zentrum seine Funktion verliert.",
+      "hint": "Die Raumstruktur geht verloren, nicht aber die Primärstruktur."
+    },
+    {
+      "front": "Kompetitive Hemmung",
+      "back": "Ein Inhibitor mit ähnlicher Struktur wie das Substrat konkurriert um das aktive Zentrum; durch hohe Substratkonzentration lässt sich die Hemmung meist abschwächen.",
+      "hint": "Wettbewerb (Konkurrenz) direkt am aktiven Zentrum."
+    },
+    {
+      "front": "Allosterische Hemmung",
+      "back": "Ein Effektor bindet an ein allosterisches Zentrum und verändert die Raumstruktur des Enzyms, sodass sich die Substratzugänglichkeit oder -affinität am aktiven Zentrum ändert.",
+      "hint": "Bindung findet an einer anderen Stelle als dem aktiven Zentrum statt."
+    },
+    {
+      "front": "ATP (Adenosintriphosphat)",
+      "back": "Universeller Energieträger der Zelle; durch Hydrolyse zu ADP und Pi wird Energie für endergone zelluläre Prozesse bereitgestellt.",
+      "hint": "Hat drei Phosphatreste und speichert Energie in energiereichen Bindungen."
+    },
+    {
+      "front": "Reduktionsäquivalente (NADH/H+, FADH2, NADPH/H+)",
+      "back": "Coenzyme, die Elektronen und Protonen aufnehmen (reduziert werden) und in nachfolgenden Stoffwechselschritten wieder abgeben (oxidiert werden).",
+      "hint": "Elektronen- und Wasserstoff-Transporter im Stoffwechsel."
+    },
+    {
+      "front": "Glykolyse",
+      "back": "Im Cytoplasma ablaufender Abbau von Glucose (C6) zu zwei Molekülen Pyruvat (C3) mit einem Nettogewinn von 2 ATP und 2 NADH/H+.",
+      "hint": "Erster Schritt des Glucoseabbaus, findet im Cytosol statt."
+    },
+    {
+      "front": "Oxidative Decarboxylierung",
+      "back": "Umwandlung von Pyruvat (C3) in der Mitochondrienmatrix unter Abspaltung von CO2 und Bildung von NADH/H+ zu Acetyl-CoA (C2).",
+      "hint": "Verbindungsglied zwischen Glykolyse und Citratzyklus."
+    },
+    {
+      "front": "Citratzyklus (Krebs-Zyklus)",
+      "back": "Zyklischer Abbauweg in der Mitochondrienmatrix, bei dem Acetyl-CoA vollständig zu CO2 oxidiert wird und Reduktionsäquivalente (NADH/H+, FADH2) sowie ATP/GTP entstehen.",
+      "hint": "Hier entsteht der Großteil des freigesetzten CO2 bei der Zellatmung."
+    },
+    {
+      "front": "Atmungskette und oxidative Phosphorylierung",
+      "back": "Elektronentransport über Redoxsysteme an der inneren Mitochondrienmembran auf O2 als finalen Elektronenakzeptor; der aufgebaute Protonengradient treibt die ATP-Synthase an.",
+      "hint": "Chemiosmotische Kopplung an der inneren Membran des Mitochondriums."
+    },
+    {
+      "front": "Funktion des Sauerstoffs bei der aeroben Zellatmung",
+      "back": "Sauerstoff (O2) dient am Ende der Atmungskette als finaler Elektronenakzeptor und reagiert mit Elektronen und Protonen zu Wasser (H2O).",
+      "hint": "Ohne O2 staut sich die Atmungskette und die ATP-Ausbeute bricht ein."
+    },
+    {
+      "front": "Bedeutung der inneren Mitochondrienmembran (Cristae)",
+      "back": "Die Einfaltungen vergrößern die Membranoberfläche stark für zahlreiche Elektronentransportketten und ATP-Synthasen sowie für die Trennung von Matrix und Intermembranraum.",
+      "hint": "Struktur-Funktion-Beziehung zur Oberflächenvergrößerung."
+    },
+    {
+      "front": "Milchsäuregärung",
+      "back": "Anaerober Stoffwechselweg, bei dem Pyruvat durch NADH/H+ zu Lactat reduziert wird; dadurch wird NAD+ für die Glykolyse regeneriert (Netto 2 ATP pro Glucose).",
+      "hint": "Kommt u. a. bei starker Muskelbelastung oder Milchsäurebakterien vor."
+    },
+    {
+      "front": "Alkoholische Gärung",
+      "back": "Anaerober Abbauweg (z. B. bei Hefen), bei dem Pyruvat unter CO2-Abspaltung zu Ethanal wird und dieses durch NADH/H+ zu Ethanol reduziert wird; regeneriert NAD+ für die Glykolyse.",
+      "hint": "Hierbei wird CO2 frei, im Gegensatz zur Milchsäuregärung."
+    },
+    {
+      "front": "Warum betreiben Gärungsorganismen überhaupt Gärung?",
+      "back": "Um NAD+ aus NADH/H+ zurückzugewinnen, damit die Glykolyse ohne Sauerstoff weiterlaufen und weiterhin 2 ATP pro Glucose liefern kann.",
+      "hint": "Ohne NAD+ würde die Glykolyse sofort stoppen."
+    },
+    {
+      "front": "Bruttogleichung der Fotosynthese",
+      "back": "6 CO2 + 12 H2O -> (Licht, Chlorophyll) -> C6H12O6 + 6 O2 + 6 H2O (bzw. gekürzt mit 6 H2O auf der Eduktseite).",
+      "hint": "Aus anorganischem CO2 und H2O entsteht Glucose und O2."
+    },
+    {
+      "front": "Lichtabhängige Reaktion (Primärreaktion)",
+      "back": "Läuft an den Thylakoidmembranen ab: Lichtenergie treibt die Fotolyse des Wassers (O2-Freisetzung) und den Elektronentransport an; dabei entstehen ATP und NADPH/H+.",
+      "hint": "Findet an den Thylakoiden statt und liefert Energie- und Reduktionsäquivalente."
+    },
+    {
+      "front": "Fotolyse des Wassers",
+      "back": "Lichtgetriebene Spaltung von Wassermolekülen am Fotosystem II (2 H2O -> O2 + 4 H+ + 4 e-); liefert Elektronen zum Ausgleich der Elektronenlücke im Chlorophyll und setzt O2 frei.",
+      "hint": "Quelle des bei der Fotosynthese freigesetzten Sauerstoffs."
+    },
+    {
+      "front": "Calvin-Zyklus (lichtunabhängige Reaktion)",
+      "back": "Läuft im Stroma des Chloroplasten ab: CO2 wird an Ribulose-1,5-bisphosphat (RuBP, C5) fixiert (Enzym RuBisCO) und unter Verbrauch von ATP und NADPH/H+ zu Glucose (C6) reduziert.",
+      "hint": "Findet im Stroma statt und benötigt die Produkte der Lichtreaktion."
+    },
+    {
+      "front": "RuBisCO",
+      "back": "Schlüsselenzym des Calvin-Zyklus im Stroma, das die Fixierung von CO2 an den Akzeptor Ribulose-1,5-bisphosphat (RuBP) katalysiert.",
+      "hint": "Häufigstes Enzym der Erde, zuständig für die CO2-Fixierung."
+    },
+    {
+      "front": "Struktur-Funktion-Beziehung im Laubblatt (Palisadengewebe)",
+      "back": "Säulenförmige, dicht gepackte Zellen mit besonders vielen Chloroplasten unter der oberen Epideris ermöglichen eine maximale Lichtabsorption.",
+      "hint": "Liegt auf der lichtzugewandten Blattoberseite."
+    },
+    {
+      "front": "Spaltöffnungen (Stomata)",
+      "back": "Regulierbare Poren (meist an der Blattunterseite), die den Gasaustausch (CO2-Aufnahme, O2-Abgabe) sowie die Transpiration steuern; bei Wassermangel schließen sie sich.",
+      "hint": "Dilemma zwischen CO2-Aufnahme und Wasserverlust."
+    },
+    {
+      "front": "Absorptionsspektrum vs. Wirkungsspektrum",
+      "back": "Das Absorptionsspektrum zeigt, welche Wellenlängen Farbstoffe (z. B. Chlorophyll a/b) aufnehmen (v. a. Blau und Rot); das Wirkungsspektrum zeigt die tatsächliche Fotosyntheserate je Wellenlänge.",
+      "hint": "Grünlücke in der Mitte des sichtbaren Lichtspektrums."
+    },
+    {
+      "front": "Begrenzende Faktoren der Fotosynthese (Minimumgesetz)",
+      "back": "Die Fotosyntheserate wird durch den Faktor begrenzt, der im Verhältnis zum Bedarf am knappsten vorliegt (meist Lichtintensität, CO2-Konzentration oder Temperatur).",
+      "hint": "Sättigungskurven zeigen, ab wann ein anderer Faktor limitierend wird."
+    },
+    {
+      "front": "Lichtkompensationspunkt",
+      "back": "Die Lichtintensität, bei der die O2-Produktion (bzw. CO2-Aufnahme) der Fotosynthese genau dem O2-Verbrauch (bzw. der CO2-Abgabe) der Zellatmung entspricht (Netto-Gaswechsel = 0).",
+      "hint": "Gleichgewicht zwischen Fotosynthese und Zellatmung."
+    },
+    {
+      "front": "Sonnenblatt vs. Schattenblatt",
+      "back": "Sonnenblätter sind dicker mit mehrschichtigem Palisadengewebe und hoher Lichtsättigung; Schattenblätter sind dünner, großflächiger und erreichen ihren Lichtkompensationspunkt schon bei wenig Licht.",
+      "hint": "Anpassung an unterschiedliche Lichtverhältnisse in der Baumkrone."
+    }
+  ]
+}
